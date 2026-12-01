@@ -1,0 +1,4 @@
+azure-functions==1.26.0
+psycopg[binary]==3.3.9
+# psycopg needs it on Python 3.11; pip on the notebook (3.14) skips that marker when it builds the package
+typing-extensions==4.16.0
